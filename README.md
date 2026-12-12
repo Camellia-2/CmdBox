@@ -157,6 +157,21 @@ systemctl restart nginx => 重启 Nginx 服务
 - 换电脑：复制 exe 连同 `CMD Box_Collect.data.json`，或用「导入导出」把数据带走
 - Markdown 导出文件末尾有一行不可见的 `<!-- CMD Box_Collect-Data: ... -->` 注释，保留它才能无损导回
 
+### 界面展示
+
+**主界面**：左边自定义分类树，右边命令卡片与可复制的常用命令
+
+<p align="center"><img src="collect/screenshots/main.png" width="860"></p>
+
+**内置对照表**：Linux 目录结构与常用端口两页速查
+
+<p align="center"><img src="collect/screenshots/reference.png" width="860"></p>
+
+**IP / 端口检测**：解析域名、Ping 延迟、TCP 连通性
+
+<p align="center"><img src="collect/screenshots/net-check.png" width="860"></p>
+
+
 ### 下载与运行
 
 到 [Releases](https://github.com/Camellia-2/CmdBox/releases/latest) 下载 `CMD Box_Collect.exe`，双击即用。
