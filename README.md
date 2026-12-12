@@ -150,12 +150,20 @@ Windows 桌面上的命令速查本。运维、学习备忘、开发常遇到「
 systemctl restart nginx => 重启 Nginx 服务
 ```
 
-### 数据、备份与迁移
+### 🚩 数据、备份与迁移  
+> ⚠️`以下内容认真看`⚠️
 
-- 首次运行在 exe 同目录生成 `CMD Box_Collect.data.json`（你的数据）和 `backup/`（自动备份）
-- 放在 `C:\Program Files` 这类不可写目录时，数据自动落到 `%APPDATA%\CMDBoxCollect\`
-- 换电脑：复制 exe 连同 `CMD Box_Collect.data.json`，或用「导入导出」把数据带走
+- 首次运行`CMD Box_Collect.exe单文件`后，数据固定读写在`%APPDATA%\CMD Box_Collect\` 路径下
+- `CMD Box_Collect.data.json` +`backup\` 同目录生成
+- `CMD Box_Collect.data.json`（你的数据）和 `backup/`（自动备份文件夹）
+- `CMD Box_Collect.exe单文件` 无论剪切到 D 盘、E 盘、还是 U 盘、任意目录，读的都是同一份`%APPDATA%` 数据
+- `CMD Box_Collect.exe单文件` 旁边即使放了数据文件也不会被读取、不会被修改，程序也不会在旁边生成任何文件
+- 只有`%APPDATA%` 本身不可写的极端情况，才会退回` .exe` 所在目录，保障正常运行（正常情况不会触发）
+- 换电脑时 需要把`%APPDATA%`路径下的`CMD Box_Collect`整个文件夹拷贝到新电脑的`%APPDATA%`路径下使用
+- 或用「导入导出」/自动备份迁移数据。
 - Markdown 导出文件末尾有一行不可见的 `<!-- CMD Box_Collect-Data: ... -->` 注释，保留它才能无损导回
+- 一键导出全部：可选 JSON 或 Markdown 作为整库备份
+- JSON 备份建议使用 Chrome / Edge 直接拖入查看，或用 VS Code、Notepad++ 打开；
 
 ### 界面展示
 
