@@ -85,6 +85,21 @@ A command cheat sheet for the Windows desktop. In ops work, learning and develop
 
 There are also dedicated walk-through sets: a full network troubleshooting chain (check → connect → disconnect → forget → repair → test), storage and disks (smartctl / badblocks / LVM / mdadm / nvme / fstrim / hdparm), permission-denied triage, service-won't-start triage, MAC address handling, wpa_cli, and more.
 
+### Screenshots
+
+**Main window**: three-level categories on the left, command details on the right, a copy button on every usage line
+
+<p align="center"><img src="screenshots/ui-main.png" width="860"></p>
+
+**Three-level category menu**: OS → purpose → topic
+
+<p align="center"><img src="screenshots/ui-three-level.png" width="860"></p>
+
+**Command detail with one-click copy**: purpose, syntax and ready-to-run usages
+
+<p align="center"><img src="screenshots/ui-keyboard-debian.png" width="860"></p>
+
+
 ### Download and run
 
 Get `CMDBox.exe` from [Releases](https://github.com/Camellia-2/CmdBox/releases/latest) and double-click it.
