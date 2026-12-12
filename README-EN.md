@@ -156,6 +156,21 @@ systemctl restart nginx => restart the Nginx service
 - Moving to another machine: copy the exe together with `CMDBoxCollect.data.json`, or take the data with you using Import & Export
 - An exported Markdown file ends with an invisible `<!-- CMDBoxCollect-Data: ... -->` comment; keep it and the file imports back losslessly
 
+### Screenshots
+
+**Main window**: your own category tree on the left, command cards with copy-ready usages on the right
+
+<p align="center"><img src="collect/screenshots/main.png" width="860"></p>
+
+**Built-in cheat sheet**: Linux directory structure and common ports
+
+<p align="center"><img src="collect/screenshots/reference.png" width="860"></p>
+
+**IP / port check**: DNS resolution, ping latency and TCP connectivity
+
+<p align="center"><img src="collect/screenshots/net-check.png" width="860"></p>
+
+
 ### Download and run
 
 Get `CMDBoxCollect.exe` from [Releases](https://github.com/Camellia-2/CmdBox/releases/latest) and double-click it.
