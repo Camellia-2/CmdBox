@@ -86,6 +86,21 @@ Windows 桌面上的命令速查本。运维、学习备忘、开发常遇到「
 
 专项条目也做了：网络排错一条龙（查 → 连 → 断 → 忘 → 修 → 测）、存储与磁盘（smartctl / badblocks / LVM / mdadm / nvme / fstrim / hdparm）、权限被拒排查、服务起不来排查、MAC 地址操作、wpa_cli 等。
 
+### 界面展示
+
+**主界面**：左边三层分类，右边命令详情，每条用法右侧都有独立的「复制」按钮
+
+<p align="center"><img src="screenshots/ui-main.png" width="860"></p>
+
+**三层分类菜单**：一级选系统，二级选用途，三级最细
+
+<p align="center"><img src="screenshots/ui-three-level.png" width="860"></p>
+
+**命令详情与一键复制**：每条命令有用途、语法、常用命令
+
+<p align="center"><img src="screenshots/ui-keyboard-debian.png" width="860"></p>
+
+
 ### 下载与运行
 
 到 [Releases](https://github.com/Camellia-2/CmdBox/releases/latest) 下载 `CMD Box.exe`，双击即用。
