@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  两个 Windows 命令行速查工具，单文件绿色版，不安装、不联网、不写注册表。<br>
-  Two portable Windows command-lookup tools — no install, no network, no registry.
+  两个可以随时使用的 命令速查和备忘 小工具，适合网络运维和各种命令的学习使用者，单文件绿色版，不安装、不联网、不写注册表。<br>
+  Two handy tools—Command Quick Reference and Notes—that can be used at any time. They are suitable for network operations and maintenance professionals and for anyone learning various commands. Each is a single-file, standalone version: no installation required, no internet connection needed, and no registry modifications required.
 </p>
 
 ---
@@ -19,11 +19,11 @@
 
 # 中文
 
-## 一句话
+## 两个工具的主要区别和怎么选择
 
-**CMDBox** 内置 745 条命令，装上就能查；**CMDBox Collect** 从空白开始，按自己的系统和软件习惯往里收命令。两个可以同时装，互不干扰。
+**`CMD Box`** 是作者初期为了自用而编写，目前内置 745 条常用命令，恰巧这些命令也符合你的使用习惯，那么你装上就能查用；**`CMDBox Collect`** 是在发布前重新编译从 **`CMDBox`** 衍生而来，它是空白开始，你可以自由编辑分类，按自己的系统和软件习惯往里收命令，并在**CMD Box**的基础上做了小幅度优化和升级；两个可以同时使用，互不干扰。
 
-## 一览：该用哪个
+## 一览：**`CMD Box & CMD Box_Collect`**
 
 | | CMDBox | CMDBox Collect |
 | --- | --- | --- |
@@ -41,15 +41,17 @@
 | 体积 | 约 583 KB | 约 210 KB |
 | 下载 | `CMDBox.exe` | `CMDBoxCollect.exe` |
 
-不想折腾、立刻要查命令 → 用 CMDBox；有自己的命令习惯、想攒一套私人库 → 用 CMDBox Collect。都在 [Releases](../../releases/latest) 里下载。
+不想折腾、立刻要查命令 → 用 **`CMD Box`**；有自己的命令习惯、想攒一套私人库 → 用 **`CMD Box_Collect`** 都在 [Releases](../../releases/latest) 里下载。
+
+**继续看** [CMD Box说明](#cmd-box--说明) 或 [CMD Box_Collect说明](#cmd-box_collect--说明)
 
 ---
 
-## CMDBox —— 内置 745 条，装上就查
+## CMD Box —— 说明
 
 ### 它是什么
 
-Windows 桌面上的命令速查本。运维、渗透测试、开发常遇到「知道要干什么，想不起命令怎么写」：翻 man 太慢，搜网页又常是过时片段。CMDBox 把 **745 条命令与工具、6003 条可直接执行的用法**按「系统 → 用途 → 命令」三层归好，每条给一句大白话用途、参数语法、6～20 条真实可跑的写法，点一下就复制。
+Windows 桌面上的命令速查本。运维、学习备忘、开发常遇到「知道要干什么，想不起命令怎么写」：翻太慢，搜网页又常是过时片段。CMD Box 把 **745 条命令与工具、6003 条可直接执行的用法**按「系统 → 用途 → 命令」三层归好，每条给一句大白话用途、参数语法、6～20 条真实可跑的写法，点一下就复制。
 
 ### 功能
 
@@ -92,11 +94,11 @@ Windows 桌面上的命令速查本。运维、渗透测试、开发常遇到「
 
 ---
 
-## CMDBox Collect —— 自己收集，越用越顺
+## CMD Box_Collect —— 说明
 
 ### 它是什么
 
-纯本地的命令收藏夹。CMDBox 给你一份现成库，Collect 给你一个空本子：按自己的系统和软件习惯，一层层建分类、一条条收命令，攒成只属于你的命令库。数据全在本机，不联网、不上传、不要账号。
+纯本地自建、自由分类、可编辑的命令收藏夹；单文件运行，体积小，方便携带；按自己的系统和软件习惯，一层层建分类、一条条收命令，攒成只属于你的命令库。数据全在本机，不联网、不上传、不要账号。
 
 ### 功能
 
@@ -160,7 +162,8 @@ systemctl restart nginx => 重启 Nginx 服务
 
 **Windows 7 能用吗？**
 
-CMDBox 可以（需装 .NET Framework 4.8 与 SP1）；CMDBox Collect 要求 Windows 10 / 11 x64。
+可以，Windows 7 SP1 / 8.1 / 10 / 11，32 位与 64 位均可；
+需要 **`.NET Framework 4.8`**（Win10 1903 之后、Win11 已自带，Win7 需先装
 
 **能放 U 盘里带走吗？**
 
@@ -168,11 +171,11 @@ CMDBox 可以（需装 .NET Framework 4.8 与 SP1）；CMDBox Collect 要求 Win
 
 **Linux / macOS 能用吗？**
 
-图形界面基于 WinForms，只能在 Windows 上运行。
+图形界面基于 WinForms，只能在 Windows 上运行,如有macOS等需求可以反馈。
 
 ---
 
-## 从源码编译（CMDBox）
+## 从源码编译（CMD Box）
 
 不需要 Visual Studio，也不需要 .NET SDK，系统自带的 C# 编译器就够：
 
