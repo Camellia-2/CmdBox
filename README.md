@@ -2,7 +2,7 @@
   <img src="banner.png" alt="CMDBox & CMDBox Collect" width="820">
 </p>
 
-<h1 align="center">CMD Box · 命令盒子 & CMD Box_Collect</h1>
+<h1 align="center">CMD Box · 命令盒子 & CMD Box_Collect · 命令盒子集</h1>
 
 <p align="center">
   <b>中文</b> &nbsp;·&nbsp; <b><a href="README-EN.md">English</a></b>
