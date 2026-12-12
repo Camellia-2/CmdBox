@@ -25,7 +25,7 @@
 
 ## 一览：**`CMD Box & CMD Box_Collect`**
 
-| | CMDBox | CMDBox Collect |
+| | CMD Box | CMD Box_Collect |
 | --- | --- | --- |
 | 一句话 | 省事，打开就有 745 条 | 自由，只收你自己用的 |
 | 命令从哪来 | 内置，作者整理好 | 你自己建，从空白开始 |
@@ -37,7 +37,7 @@
 | 自动备份 | 无 | 每次写入前快照，保留最近 30 份 |
 | 附加工具 | 无 | 内置对照表、IP / 端口连通性检测 |
 | 数据存放 | 全部编译在 exe 内 | exe 同目录 `CMDBoxCollect.data.json` + `backup/` |
-| 系统要求 | Win 7 SP1 / 8.1 / 10 / 11，32 与 64 位 | Win 10 / 11（x64） |
+| 系统要求 | Win 7 SP1 ~ Win 11 | Win 7 SP1 ~ Win 11 |
 | 体积 | 约 583 KB | 约 210 KB |
 | 下载 | `CMDBox.exe` | `CMDBoxCollect.exe` |
 
@@ -88,9 +88,9 @@ Windows 桌面上的命令速查本。运维、学习备忘、开发常遇到「
 
 ### 下载与运行
 
-到 [Releases](../../releases/latest) 下 `CMDBox.exe`，双击即用。
+到 [Releases](../../releases/latest) 下载 `CMD Box.exe`，双击即用。
 
-**运行环境**：Windows 7 SP1 / 8.1 / 10 / 11，32 位与 64 位均可；需要 .NET Framework 4.8（Win10 1903 之后、Win11 已自带，Win7 需先装）。
+**运行环境**：Windows 7 SP1 ~ Win 11 ；Win7 需要安装 .NET Framework 4.8（Win10 1903 之后、Win11 已自带）。
 
 ---
 
@@ -146,15 +146,16 @@ systemctl restart nginx => 重启 Nginx 服务
 
 到 [Releases](../../releases/latest) 下 `CMDBoxCollect.exe`，双击即用。
 
-**运行环境**：Windows 10 / 11（x64），.NET Framework 4.8（系统自带，无需另装）。
+**运行环境**：Windows 7 SP1 ~ Win 11 ；Win7 需要安装 .NET Framework 4.8（Win10 1903 之后、Win11 已自带）。
 
 ---
 
 ## 常见问题
 
-**杀毒软件报毒怎么办？**
+**如`CMD Box`遭遇报毒**
+纯属误报，仅`CMD Box`有小概率可能误报的情况，因为**`CMD Box`**记录了很多Kali的使用命令,又是单文件小体积
+无签名的可执行文件，很容易被误报，详情具体可参考
 
-这是自编译、无数字签名的 C# 程序很容易遇到的情况，不是真的有病毒——程序不联网、不写注册表、不执行命令库里的任何命令，只做文本展示和复制。代码全部开源，你可以自己用系统自带的编译器重新编译一份核对。详细原因和处理办法见下方「关于误报」一节。
 
 **需要联网吗？**
 
