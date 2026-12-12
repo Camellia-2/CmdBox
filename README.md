@@ -2,15 +2,15 @@
   <img src="banner.png" alt="CMDBox & CMDBox Collect" width="820">
 </p>
 
-<h1 align="center">CMDBox · 命令盒子</h1>
+<h1 align="center">CMD Box · 命令盒子 & CMD Box_Collect</h1>
 
 <p align="center">
   <b>中文</b> &nbsp;·&nbsp; <b><a href="README-EN.md">English</a></b>
 </p>
 
 <p align="center">
-  两个可以随时使用的 命令速查和备忘 小工具，适合网络运维和各种命令的学习使用者，单文件绿色版，不安装、不联网、不写注册表。<br>
-  Two handy tools—Command Quick Reference and Notes—that can be used at any time. They are suitable for network operations and maintenance professionals and for anyone learning various commands. Each is a single-file, standalone version: no installation required, no internet connection needed, and no registry modifications required.
+  两个可以随时使用的 命令速查和备忘 小工具，适合网络运维和各种命令的学习使用者，单文件绿色版，不安装、不联网、不写注册表。
+  
 </p>
 
 ---
