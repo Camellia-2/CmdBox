@@ -37,8 +37,7 @@
 | Extras | None | Built-in cheat sheets, IP / port connectivity check |
 | Data location | All compiled into the exe | `CMDBoxCollect.data.json` + `backup/` next to the exe |
 | Requirements | Win 7 SP1 ~ Win 11 | Win 7 SP1 ~ Win 11 |
-| Size | ≈ 583 KB | ≈ 210 KB |
-| Download | `CMDBox.exe` | `CMDBoxCollect.exe` |
+| Size | ≈ 576 KB | ≈ 219 KB |
 
 Want zero tinkering and need a command right now → **`CMD Box`**. Have your own habits and want a private library → **`CMD Box_Collect`**. Both are on the [Releases](https://github.com/Camellia-2/CmdBox/releases/latest) page.
 
