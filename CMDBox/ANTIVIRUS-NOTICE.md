@@ -1,6 +1,6 @@
 # 关于杀毒软件误报
 
-## 一句话
+## 说明
 
 `CMDBox.exe` 不是病毒。它是用 Windows 自带编译器编译的 C# 程序，不联网、不写注册表、不执行命令库里的任何命令，只做文本展示和复制。
 
@@ -21,39 +21,6 @@
 1. **核对哈希**：Release 页面写了 SHA256，本地执行 `certutil -hashfile CMDBox.exe SHA256` 比对
 2. **看数字签名**：右键 → 属性 → 数字签名，无签名是正常的（开源个人项目）
 3. **自己编译**：源码在仓库 `src/` 里，用 README 里那条 `csc.exe` 命令编译一份，行为与发布版一致
-
-## 三条真正有效的处理办法
-
-### 1. 代码签名
-
-签名后 Windows 会显示发布者名称，SmartScreen 不再拦截，多数引擎的启发式评分会降一档。
-
-- 开源项目可申请 [SignPath Foundation](https://signpath.org/) 的免费签名，不必买证书
-- 商业用途可购买 OV 证书（千元级/年），EV 证书可立刻获得 SmartScreen 信誉
-- 本地自签证书只对自己机器有效，对别人无效
-
-### 2. 向厂商提交误报
-
-一旦某个引擎把文件加入白名单，全球用户都不再被报，这是唯一"一次性解决"的路径。
-
-| 厂商 | 入口 |
-| --- | --- |
-| 微软 Defender | <https://www.microsoft.com/en-us/wdsi/filesubmission> → 选 "Software developer" → 上传 exe → 勾选"我认为这是误报" |
-| 360 | <https://open.soft.360.cn/report.php> |
-| 火绒 | 官方论坛「误报反馈」版块上传样本 |
-| 腾讯电脑管家 | <https://guanjia.qq.com/online_server/report_url.html> |
-
-提交说明可以直接用这段英文，比空着通过率高：
-
-> This is a read-only offline command reference tool. It contains a plain-text database of Linux and Windows command usages for learning and daily administration. The executable performs no network access, installs nothing, and does not execute any of the documented commands. Strings such as "msfvenom" or "reverse_tcp" are documentation text, not functional code. Please whitelist.
-
-微软一般 24–72 小时回结果，通过后需等下一次病毒库更新才生效。
-
-### 3. 分发方式
-
-- 优先发 zip 包，裸 exe 触发附件扫描的概率更高
-- Release 里贴 SHA256，让人能自己校验
-- 文件名别带 `hack`、`crack`、`tool` 之类的关键词，文件名本身也参与打分
 
 ## 使用建议
 
