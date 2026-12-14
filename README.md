@@ -39,7 +39,6 @@
 | 数据存放 | 全部编译在 exe 内 | exe 同目录 `CMDBoxCollect.data.json` + `backup/` |
 | 系统要求 | Win 7 SP1 ~ Win 11 | Win 7 SP1 ~ Win 11 |
 | 体积 | 约 576 KB（589,824 字节） | 约 219 KB（224,256 字节） |
-| 下载 | `CMDBox.exe` | `CMDBoxCollect.exe` |
 
 不想折腾、立刻要查命令 → 用 **`CMD Box`**；有自己的命令习惯、想攒一套私人库 → 用 **`CMD Box_Collect`**，都在 [Releases](https://github.com/Camellia-2/CmdBox/releases/latest) 里下载。
 
